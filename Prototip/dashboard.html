@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Nadzorna plošča | eVojniInvalid</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dashboard-grid { display: grid; grid-template-columns: 250px 1fr; gap: 30px; max-width: 1200px; margin: 40px auto; }
+        .nav-sidebar { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .nav-sidebar ul { list-style: none; padding: 0; }
+        .nav-sidebar li { padding: 12px; border-bottom: 1px solid #eee; cursor: pointer; color: var(--primary-blue); }
+        .nav-sidebar li.active { font-weight: bold; border-left: 4px solid var(--primary-blue); background: #f0f7ff; }
+        .msg-box { border-left: 4px solid var(--gdpr-orange); background: #fffcf5; padding: 20px; margin-bottom: 20px; border-radius: 4px; }
+        .status-pill { padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+        .status-pending { background: #fff3e0; color: #ef6c00; }
+    </style>
+</head>
+<body>
+    <div class="gov-header">Republika Slovenija | Ministrstvo za obrambo</div>
+
+    <div class="dashboard-grid">
+        <aside class="nav-sidebar">
+            <ul>
+                <li>Nova vloga</li>
+                <li class="active">Moje vloge (1)</li>
+                <li onclick="location.href='arhiv.html'">Arhiv odločb</li>
+                <li>Nastavitve profila</li>
+            </ul>
+        </aside>
+
+        <main class="main-content-area">
+            <h2>Pregled aktivnih postopkov</h2>
+            
+            <div class="msg-box">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                    <div>
+                        <strong style="color: var(--dark-blue);">Sporočilo uradnika MORS: Preverjanje popolnosti</strong>
+                        <p style="font-size: 14px; margin: 10px 0;">Vaša vloga št. #2024-085 je bila sprejeta. Trenutno poteka avtomatska validacija podatkov in pregled dokumentacije.</p>
+                    </div>
+                    <span class="status-pill status-pending">V OBDELAVI</span>
+                </div>
+                <hr style="border: 0; border-top: 1px solid #ffe082; margin: 10px 0;">
+                <p style="font-size: 12px; color: #666;">Če bo vloga nepopolna, boste tukaj prejeli navodila za dopolnitev.</p>
+            </div>
+
+            <div class="card" style="max-width: 100%; margin: 0;">
+                <h3>Povzetek oddane vloge</h3>
+                <table style="width: 100%; font-size: 14px; border-collapse: collapse;">
+                    <tr style="border-bottom: 1px solid #eee;">
+                        <td style="padding: 10px 0;"><strong>Datum oddaje:</strong></td>
+                        <td>07. 01. 2026</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px 0;"><strong>Identifikacija:</strong></td>
+                        <td>Janez Novak (SI-PASS potrjeno)</td>
+                    </tr>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

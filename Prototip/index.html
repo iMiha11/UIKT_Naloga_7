@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Vloga za uveljavljanje pravic | eVojniInvalid</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .main-vloga { max-width: 900px; margin: 40px auto; background: white; padding: 40px; border-radius: 8px; }
+        .section-title { border-bottom: 2px solid var(--primary-blue); padding-bottom: 5px; margin: 30px 0 15px; color: var(--dark-blue); }
+    </style>
+</head>
+<body>
+    <div class="gov-header">Republika Slovenija | Ministrstvo za obrambo</div>
+
+    <div class="main-vloga">
+        <h2>Vloga za uveljavljanje pravic vojnega invalida</h2>
+        <p style="font-size: 12px; color: #666;">Skladno z GDPR (MEA03)</p>
+
+        <section>
+            <h3 class="section-title">1. Osnovni identifikacijski podatki</h3>
+            <div class="form-group">
+                <label>Ime in priimek</label>
+                <input type="text" value="Janez Novak" disabled>
+                <span style="font-size: 10px; color: var(--primary-blue); font-weight: bold;">AVTOMATSKI UVOZ: CRP</span>
+            </div>
+            <div class="form-group">
+                <label>EMŠO</label>
+                <input type="text" value="0101970500123" disabled>
+                <span style="font-size: 10px; color: var(--primary-blue); font-weight: bold;">AVTOMATSKI UVOZ: CRP</span>
+            </div>
+            <div class="form-group">
+                <label>E-poštni naslov <span class="badge badge-manual">ROČNI VNOS</span></label>
+                <input type="email" value="janez.novak@primer.si">
+            </div>
+        </section>
+
+        <section>
+            <h3 class="section-title">2. Zdravstvena dokumentacija</h3>
+            <p style="font-size: 14px;">Sistem je na podlagi vaše digitalne identitete varno pridobil podatke iz modula <strong>eZdravje</strong>:</p>
+            <div class="form-group">
+                <input type="checkbox" checked disabled> Izvid specialističnega pregleda (UKC Ljubljana) - 2024<br>
+                <input type="checkbox" checked disabled> Odločba o telesni okvari (ZPIZ)
+            </div>
+        </section>
+
+        <section>
+            <h3 class="section-title">3. Privolitve in varstvo podatkov</h3>
+            <div class="form-group" style="font-size: 14px;">
+                <input type="checkbox" id="p1" required> 
+                <label for="p1" style="display:inline; font-weight: normal;">Dovoljujem Ministrstvu za obrambo vpogled v moje zdravstvene evidence za namen tega postopka. *</label>
+            </div>
+            <div class="form-group" style="font-size: 14px;">
+                <input type="checkbox" id="p2" required> 
+                <label for="p2" style="display:inline; font-weight: normal;">Potrjujem, da sem seznanjen z <a href="#">Izjavo o zasebnosti (člen 13 GDPR)</a>.</label>
+            </div>
+        </section>
+
+        <div style="display: flex; gap: 10px; margin-top: 30px;">
+            <button class="btn-secondary" style="width: auto; margin:0;">Prekliči</button>
+            <button class="btn-main" style="width: auto;">Nadaljuj na digitalni podpis</button>
+        </div>
+    </div>
+
+<div class="cookie-bar" id="cookieBar">
+    <div class="cookie-content">
+        <strong>Obvestilo o zasebnosti:</strong> 
+        Sistem uporablja nujne tehnične piškotke za zagotavljanje varne seje (MEA03) in preprečevanje nepooblaščenega dostopa do vaših osebnih podatkov.
+    </div>
+    <button class="cookie-btn" onclick="document.getElementById('cookieBar').style.display='none'">
+        Razumem
+    </button>
+</div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Arhiv odločb | eVojniInvalid</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .archive-table { width: 100%; background: white; border-radius: 8px; border-collapse: collapse; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .archive-table th { background: var(--dark-blue); color: white; text-align: left; padding: 15px; }
+        .archive-table td { padding: 15px; border-bottom: 1px solid #eee; }
+        .btn-download { color: var(--primary-blue); text-decoration: none; font-weight: bold; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <div class="gov-header">Republika Slovenija | Ministrstvo za obrambo</div>
+
+    <div style="max-width: 1000px; margin: 40px auto; padding: 0 20px;">
+        <button onclick="history.back()" style="margin-bottom: 20px; cursor: pointer;">← Nazaj na nadzorno ploščo</button>
+        <h2>Arhiv digitalno podpisanih odločb</h2>
+        <p class="subtitle">Tukaj so shranjene vse končne odločbe, izdane s strani komisije MORS.</p>
+
+        <table class="archive-table">
+            <thead>
+                <tr>
+                    <th>Št. odločbe</th>
+                    <th>Vrsta postopka</th>
+                    <th>Datum izdaje</th>
+                    <th>Status</th>
+                    <th>Dokument</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>ODL-2026-001</td>
+                    <td>Status vojnega invalida</td>
+                    <td>07. 01. 2026</td>
+                    <td><span style="color: var(--success-green); font-weight: bold;">ODOBRENO</span></td>
+                    <td><a href="#" class="btn-download">📄 Prenesi PDF (e-podpisano)</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="gdpr-info-box" style="margin-top: 30px;">
+            <strong>Podatek o hrambi:</strong> Skladno z vašo privolitvijo in zakonom se odločbe v arhivu hranijo trajno. Do njih lahko dostopate kadarkoli z vašo digitalno identiteto SI-PASS.
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,172 @@
+:root {
+    --primary-blue: #004a99;
+    --dark-blue: #002e5d;
+    --gov-gold: #ffd700;
+    --light-gray: #f4f7f9;
+    --border-color: #d1d9e0;
+    --success-green: #28a745;
+    --gdpr-orange: #ff9800;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--light-gray);
+    margin: 0;
+    color: #333;
+}
+
+/* Header */
+.gov-header {
+    background: var(--dark-blue);
+    color: white;
+    padding: 12px 40px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 3px solid var(--gov-gold);
+}
+
+/* Layout */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* GDPR Badges & Tags */
+.gdpr-header-tag {
+    background: var(--gdpr-orange);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.badge {
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.badge-manual { background: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9; }
+.badge-auto { background: #e3f2fd; color: #1565c0; border: 1px solid #bbdefb; }
+
+/* Forms */
+h2 { color: var(--dark-blue); margin-top: 0; font-size: 24px; }
+.subtitle { color: #666; font-size: 14px; margin-bottom: 25px; }
+
+.form-group { margin-bottom: 18px; }
+label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input:disabled { background: #f8f9fa; color: #555; }
+
+/* GDPR Box */
+.gdpr-info-box {
+    background: #fff9e6;
+    border: 1px solid #ffe082;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn-main {
+    width: 100%;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-main:hover { background: var(--dark-blue); }
+
+.btn-secondary {
+    width: 100%;
+    background: white;
+    border: 1px solid var(--primary-blue);
+    color: var(--primary-blue);
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Izboljšan Cookie Bar */
+.cookie-bar {
+    position: fixed;
+    bottom: 20px; /* Malo dvignjen od roba za moderen videz */
+    left: 50%;
+    transform: translateX(-50%); /* Centriranje na sredino ekrana */
+    width: 90%;
+    max-width: 800px;
+    background: white;
+    border: 1px solid var(--primary-blue);
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* Močnejša senca za boljšo vidnost */
+    border-radius: 12px;
+    z-index: 9999; /* Da je vedno nad vsem ostalim */
+    animation: slideUp 0.5s ease-out; /* Animacija ob pojavu */
+}
+
+.cookie-content {
+    color: #444;
+    line-height: 1.4;
+    padding-right: 20px;
+}
+
+.cookie-btn {
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s;
+}
+
+.cookie-btn:hover {
+    background: var(--dark-blue);
+}
+
+/* Animacija za lepši prihod na zaslon */
+@keyframes slideUp {
+    from { transform: translate(-50%, 100%); opacity: 0; }
+    to { transform: translate(-50%, 0); opacity: 1; }
+}

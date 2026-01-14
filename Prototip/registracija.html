@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Vpis v sistem | eVojniInvalid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="gov-header">Republika Slovenija | Ministrstvo za obrambo</div>
+
+    <div class="container">
+        <div class="card">
+            <div class="gdpr-header-tag">GDPR SKLADNO</div>
+            <h2>Vpis v sistem</h2>
+            <p class="subtitle">Prijava v sistem za nadaljnji postopek</p>
+
+            <div class="gdpr-info-box">
+                <strong>Obvestilo o varstvu osebnih podatkov:</strong><br>
+                Vaši podatki bodo uporabljeni izključno za identifikacijo, izdajo certifikatov in vodenje evidenc skladno z zakonodajo.
+            </div>
+
+            <form action="vloga.html">
+                <div class="form-group">
+                    <label>Ime in priimek <span class="badge badge-manual">ROČNI VNOS</span></label>
+                    <input type="text" placeholder="npr. Janez Novak" required>
+                </div>
+                <div class="form-group">
+                    <label>E-poštni naslov <span class="badge badge-manual">ROČNI VNOS</span></label>
+                    <input type="email" placeholder="vas@email.si" required>
+                </div>
+                <div class="form-group">
+                    <label>Geslo <span class="badge badge-manual">ROČNI VNOS</span></label>
+                    <input type="password" placeholder="Izberite varno geslo" required>
+                </div>
+
+                <div class="form-group" style="font-size: 13px;">
+                    <input type="checkbox" id="c1" required>
+                    <label for="c1" style="display:inline; font-weight: normal;">
+                        Strinjam se s <a href="#">splošnimi pogoji</a> in obdelavo osebnih podatkov. *
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-main">Registriraj se</button>
+                <button type="button" class="btn-secondary">Že imam račun - Prijava</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
